@@ -1,0 +1,191 @@
+SKILL GUIDE - WHICH SKILL TO USE IN WHICH SITUATION
+===================================================
+
+Built from every SKILL.md in C:\Users\aliaz\.agents\skills.
+Each entry lists only the situation that skill is meant for.
+
+
+1. PLANNING AND BUILDING SOFTWARE
+---------------------------------
+
+brainstorming
+  Use when: you are about to create a feature, component, functionality,
+  behavior change, or any new plan, in software or outside it (a talk,
+  a business, a renovation). It finds what the person actually wants and
+  produces an approved design before any building starts.
+
+writing-plans
+  Use when: you already have a spec or requirements for a multi-step task
+  and you have not touched code yet. It turns the spec into a task-by-task
+  implementation plan with exact files, tests, and steps.
+
+executing-plans
+  Use when: a plan already exists and the human chose inline/native
+  execution, or your harness has no subagent tool. You implement every task
+  yourself in this session. Not for subagent-per-task execution.
+
+
+2. ARCHITECTURE AND API DESIGN
+------------------------------
+
+architecture-guidelines
+  Use when: starting an application or feature, changing module boundaries,
+  adding a new dependency, reviewing architectural complexity, or deciding
+  where business rules belong. Technology-agnostic.
+
+api-design
+  Use when: creating or changing HTTP APIs, RPC interfaces, public
+  contracts, internal service interfaces, or client-facing operations.
+  Covers naming, validation, errors, pagination, versioning, auth,
+  idempotency, and compatibility.
+
+
+3. FRONTEND AND VISUAL DESIGN
+-----------------------------
+
+frontend-design
+  Use when: building new UI or reshaping existing UI and the visual
+  direction must be distinctive and intentional - palette, typography,
+  layout, and avoiding a templated/generated look.
+
+design-to-code
+  Use when: turning a screenshot, Figma frame, mockup, design image, or
+  live public website into responsive, accessible, production frontend
+  code. Also for exact recreation, cloning a design, matching a page,
+  repairing visual differences, greenfield Awwwards-level art direction,
+  font identification, responsive fixes, motion, and visual-diff checks.
+
+vercel-react-best-practices
+  Use when: writing, reviewing, or refactoring React/Next.js code for
+  performance - data fetching, waterfalls, bundle size, server-side
+  performance, re-renders, rendering, and JavaScript hot paths.
+
+vercel-composition-patterns
+  Use when: refactoring components with many boolean props, building a
+  reusable component library, designing flexible component APIs, or
+  working with compound components, context providers, and React 19 APIs.
+
+angular-new-app
+  Use when: creating a brand-new Angular application with the Angular CLI.
+  Not for adding features to an existing Angular app.
+
+angular-developer
+  Use when: writing Angular code or making Angular architecture decisions -
+  components, services, signals/reactivity, HTTP, forms, dependency
+  injection, routing, SSR/hybrid rendering, accessibility, animations,
+  styling, testing, naming, or CLI usage.
+
+
+4. BACKEND
+----------
+
+nodejs-backend-patterns
+  Use when: building production Node.js backend services - Express or
+  Fastify servers, REST/GraphQL APIs, microservices, authentication,
+  middleware, error handling, database integration, WebSockets, or
+  background jobs.
+
+spring-boot-skill
+  Use when: building Spring Boot 4.x applications - Spring MVC, Spring Data
+  JPA, Spring Modulith, package structure, REST APIs, entities/repositories,
+  service layer, modular monoliths, Thymeleaf, REST/web tests, ArchUnit
+  tests, Maven quality plugins, or Docker Compose for local development.
+
+
+5. 100x PROTOTYPE SUITE
+-----------------------
+All 100x-* skills require the 100x command-line tool installed.
+
+100x
+  Use when: the owner types "100x" with or without a brief, or asks for a
+  prototype worth keeping. Runs one full thread from brief to a finished,
+  reviewed, screenshot-proven prototype with a report. Number phrases set
+  versions, time, judging rounds, and subagent limits.
+
+100x-mockup
+  Use when: the owner says "mock it up", "just show me", or wants to see an
+  idea as running code fast. About 15 minutes; only the key moment must
+  work; no judges; ends UNREVIEWED.
+
+100x-wrapup
+  Use when: a deadline is close and the project must just work - "wrap it
+  up", "I have until 5pm". Makes one main path work from a clean start,
+  hides or removes unfinished work, and adds no features.
+
+100x-overnight
+  Use when: the owner is leaving and wants finished prototypes waiting -
+  "while I sleep", "I'm leaving", "build these tonight", or several briefs
+  at once. Sets the clock and watchdog, runs one child per brief, and ends
+  with a ranked report.
+
+100x-report
+  Use when: the owner comes back and asks what 100x finished - "what got
+  built", "show me the report", "morning report". Ranks finished runs,
+  explains judge holdbacks, lists runs still in progress, and opens the
+  gallery. Nothing builds.
+
+100x-setup
+  Use when: the owner wants to choose the models, effort, or judge for
+  100x, or a 100x doctor check says settings are missing. Asks one question
+  and saves the model jobs.
+
+100x-continue
+  Use when: a 100x run stopped and the owner says to pick it up - "continue
+  the run", "resume the 100x run" - or a watchdog message asks for the same.
+  Resumes the unfinished run from its last true state.
+
+100x-judge
+  Use when: the owner wants a second model to judge what 100x already built
+  - "judge it", "is this ready to ship". Runs judge rounds, triage, and
+  fixes; builds nothing new.
+
+100x-grind
+  Use when: the owner says "grind it", "keep going until it is ready to
+  ship", or "do not stop until the judge is happy". Keeps judge rounds
+  going until a fresh judge says ready to ship. Only for a 100x project
+  with judge rounds - never for making an ordinary code task pass its tests.
+
+100x-solo
+  Use when: the owner wants a whole 100x run done by this one model in this
+  one chat - "solo", "do it all yourself", "never delegate". No subagents,
+  helpers, or second model; it judges its own work in writing and says
+  nobody else looked.
+
+100x-status
+  Use when: the owner asks where a 100x project is at - "where are we at",
+  "explain where this run is". Answers in at most six lines: stage, done,
+  next, risks, waiting. Not for git status, build status, or any non-100x
+  status.
+
+100x-adhd
+  Use when: the owner wants short back-and-forth - "adhd mode", "go back
+  and forth with me", "ask me questions", "talk it through". At most three
+  points and one question per turn; shapes a loose idea into a brief;
+  nothing builds until the owner says go.
+
+100x-bakeoff
+  Use when: the owner asks whether 100x makes better prototypes than the
+  same agent without it - "does 100x help", "run the bake-off", "compare
+  with and without the skill". Runs a blind skill-off vs skill-on test and
+  builds no prototype.
+
+
+6. ALWAYS-AVAILABLE HARNESS SKILLS
+----------------------------------
+These ship with the harness rather than this skills folder.
+
+browser
+  Use when: you need to open and read a web page, click, fill a form, take
+  screenshots, or inspect console and network logs in the in-app browser.
+
+opencode
+  Use when: the question or task is about OpenCode itself - how it works,
+  configuration, V1 to V2 migration, troubleshooting, plugins, SDK,
+  server/API, agents, commands, skills, tools, permissions, MCP servers,
+  providers, models, themes, keybinds, formatters, CLI, TUI, desktop app,
+  web app, or contributing to OpenCode.
+
+report
+  Use when: the user wants to report an OpenCode issue or bug. Collects
+  diagnostics, adds reproduction context, and publishes the issue with the
+  GitHub CLI.
