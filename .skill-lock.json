@@ -1,0 +1,136 @@
+{
+  "dismissed": {},
+  "skills": {
+    "100x": {
+      "commit": "c14a9a6d9400f3e09e4595332f3e416475c60837",
+      "installedAt": "2026-12-07T10:26:53.696Z",
+      "skillFolderHash": "a75eae0217b3222907c765df065033739ba96f7e",
+      "skillPath": "skills/100x/SKILL.md",
+      "source": "DeadInternetStudios/100x-engineer-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill.git",
+      "updatedAt": "2026-12-07T10:26:53.696Z"
+    },
+    "100x-adhd": {
+      "commit": "c14a9a6d9400f3e09e4595332f3e416475c60837",
+      "installedAt": "2026-12-07T10:26:53.707Z",
+      "skillFolderHash": "5411ad4886f9a81e98ce593c5e3e31a6650bf4c7",
+      "skillPath": "skills/100x-adhd/SKILL.md",
+      "source": "DeadInternetStudios/100x-engineer-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill.git",
+      "updatedAt": "2026-12-07T10:26:53.707Z"
+    },
+    "100x-bakeoff": {
+      "commit": "c14a9a6d9400f3e09e4595332f3e416475c60837",
+      "installedAt": "2026-12-07T10:26:53.716Z",
+      "skillFolderHash": "e88598b8eb1242d4446b63a27db5dc763e437253",
+      "skillPath": "skills/100x-bakeoff/SKILL.md",
+      "source": "DeadInternetStudios/100x-engineer-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill.git",
+      "updatedAt": "2026-12-07T10:26:53.716Z"
+    },
+    "100x-continue": {
+      "commit": "c14a9a6d9400f3e09e4595332f3e416475c60837",
+      "installedAt": "2026-12-07T10:26:53.725Z",
+      "skillFolderHash": "8c80ff482a9d4d4658ccb2a83c741f80db34fd92",
+      "skillPath": "skills/100x-continue/SKILL.md",
+      "source": "DeadInternetStudios/100x-engineer-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill.git",
+      "updatedAt": "2026-12-07T10:26:53.725Z"
+    },
+    "100x-grind": {
+      "commit": "c14a9a6d9400f3e09e4595332f3e416475c60837",
+      "installedAt": "2026-12-07T10:26:53.733Z",
+      "skillFolderHash": "9871a605d06d131c44b6baf67b27e51a566ec01c",
+      "skillPath": "skills/100x-grind/SKILL.md",
+      "source": "DeadInternetStudios/100x-engineer-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill.git",
+      "updatedAt": "2026-12-07T10:26:53.733Z"
+    },
+    "100x-judge": {
+      "commit": "c14a9a6d9400f3e09e4595332f3e416475c60837",
+      "installedAt": "2026-12-07T10:26:53.743Z",
+      "skillFolderHash": "9a57f9709526534f0ee9be1669bd1fb420e6c44e",
+      "skillPath": "skills/100x-judge/SKILL.md",
+      "source": "DeadInternetStudios/100x-engineer-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill.git",
+      "updatedAt": "2026-12-07T10:26:53.743Z"
+    },
+    "100x-mockup": {
+      "commit": "c14a9a6d9400f3e09e4595332f3e416475c60837",
+      "installedAt": "2026-12-07T10:26:53.753Z",
+      "skillFolderHash": "57deca530ac4a897015ea0ef54e57a2387c113b3",
+      "skillPath": "skills/100x-mockup/SKILL.md",
+      "source": "DeadInternetStudios/100x-engineer-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill.git",
+      "updatedAt": "2026-12-07T10:26:53.753Z"
+    },
+    "100x-overnight": {
+      "commit": "c14a9a6d9400f3e09e4595332f3e416475c60837",
+      "installedAt": "2026-12-07T10:26:53.764Z",
+      "skillFolderHash": "9887aacf572f9f3c910b501cdeaaec0c8a2309f7",
+      "skillPath": "skills/100x-overnight/SKILL.md",
+      "source": "DeadInternetStudios/100x-engineer-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill.git",
+      "updatedAt": "2026-12-07T10:26:53.764Z"
+    },
+    "100x-report": {
+      "commit": "c14a9a6d9400f3e09e4595332f3e416475c60837",
+      "installedAt": "2026-12-07T10:26:53.777Z",
+      "skillFolderHash": "38a21d48ea96fb778e6db92298f13b7dc4a14e54",
+      "skillPath": "skills/100x-report/SKILL.md",
+      "source": "DeadInternetStudios/100x-engineer-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill.git",
+      "updatedAt": "2026-12-07T10:26:53.777Z"
+    },
+    "100x-setup": {
+      "commit": "c14a9a6d9400f3e09e4595332f3e416475c60837",
+      "installedAt": "2026-12-07T10:26:53.790Z",
+      "skillFolderHash": "d8b0d8ef9809b2887f01b3eead15f541840b09ac",
+      "skillPath": "skills/100x-setup/SKILL.md",
+      "source": "DeadInternetStudios/100x-engineer-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill.git",
+      "updatedAt": "2026-12-07T10:26:53.790Z"
+    },
+    "100x-solo": {
+      "commit": "c14a9a6d9400f3e09e4595332f3e416475c60837",
+      "installedAt": "2026-12-07T10:26:53.803Z",
+      "skillFolderHash": "9ded1620c454e640ed8690babf438d765160abda",
+      "skillPath": "skills/100x-solo/SKILL.md",
+      "source": "DeadInternetStudios/100x-engineer-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill.git",
+      "updatedAt": "2026-12-07T10:26:53.803Z"
+    },
+    "100x-status": {
+      "commit": "c14a9a6d9400f3e09e4595332f3e416475c60837",
+      "installedAt": "2026-12-07T10:26:53.816Z",
+      "skillFolderHash": "8881698910424f3fcfd88e883dde5a6525be8b00",
+      "skillPath": "skills/100x-status/SKILL.md",
+      "source": "DeadInternetStudios/100x-engineer-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill.git",
+      "updatedAt": "2026-12-07T10:26:53.816Z"
+    },
+    "100x-wrapup": {
+      "commit": "c14a9a6d9400f3e09e4595332f3e416475c60837",
+      "installedAt": "2026-12-07T10:26:53.829Z",
+      "skillFolderHash": "1275850e042e4c85121b162d2972f3483549a9e8",
+      "skillPath": "skills/100x-wrapup/SKILL.md",
+      "source": "DeadInternetStudios/100x-engineer-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill.git",
+      "updatedAt": "2026-12-07T10:26:53.829Z"
+    }
+  },
+  "version": 3
+}
